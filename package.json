@@ -1,1 +1,1 @@
-{"description":"Drama Queen Houseplant — one dramatic, funny line from a houseplant nobody has watered.","license":"MIT","main":"main.ts","name":"drama-queen-houseplant","type":"module","version":"1.0.0"}
+{"description":"Drama Queen Houseplant — one dramatic line from an unwatered houseplant.","license":"MIT","main":"main.ts","name":"drama-queen-houseplant","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
